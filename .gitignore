@@ -1,0 +1,21 @@
+# ffmpeg 二进制（体积太大，不进版本库）
+bin/
+bin/*.exe
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 转换产物
+*.mp4
+*.ts
+*.m4s
+*.m3u8
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
